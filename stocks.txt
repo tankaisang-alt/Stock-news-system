@@ -1,0 +1,5 @@
+TSLA
+FUTU
+NVDA
+
+NBIS
